@@ -2,7 +2,7 @@
 title: "O Segredo para Acertar na Escolha de Impressoras com Bom Custo-Benefício para Idosos Sem Depender de Vendedor"
 description: "O Segredo para Acertar na Escolha de Impressoras com Bom Custo-Benefício para Idosos Sem Depender de Vendedor"
 pubDate: "2026-12-27"
-heroImage: "/images/o-segredo-para-acertar-na-escolha-de-impressoras-com-bom-custo-beneficio-para-id.jpg"
+heroImage: "https://images.pexels.com/photos/12828562/pexels-photo-12828562.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "impressoras para idosos"
   - "custo-benefício em impressão"

@@ -2,7 +2,7 @@
 title: "Os 12 Melhores Modelos de Impressoras com Bom Custo-Benefício para Idosos com Ótimo Custo-Benefício"
 description: "Os 12 Melhores Modelos de Impressoras com Bom Custo-Benefício para Idosos com Ótimo Custo-Benefício"
 pubDate: "2026-12-27"
-heroImage: "/images/os-12-melhores-modelos-de-impressoras-com-bom-custo-beneficio-para-idosos-com-ot.jpg"
+heroImage: "https://images.pexels.com/photos/14612678/pexels-photo-14612678.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "impressoras idosos"
   - "custo benefício"

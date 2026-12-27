@@ -2,7 +2,7 @@
 title: "5 Recursos Indispensáveis que Todo Bom Impressoras com Bom Custo-Benefício para Idosos Precisa Ter"
 description: "5 Recursos Indispensáveis que Todo Bom Impressoras com Bom Custo-Benefício para Idosos Precisa Ter"
 pubDate: "2026-12-27"
-heroImage: "/images/5-recursos-indispensaveis-que-todo-bom-impressoras-com-bom-custo-beneficio-para-.jpg"
+heroImage: "https://images.pexels.com/photos/12828562/pexels-photo-12828562.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Impressora"
   - "Custo-Benefício Idosos"

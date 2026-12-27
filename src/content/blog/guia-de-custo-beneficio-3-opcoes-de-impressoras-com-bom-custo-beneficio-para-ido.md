@@ -2,7 +2,7 @@
 title: "Guia de Custo-Benefício: 3 Opções de Impressoras com Bom Custo-Benefício para Idosos Que Valem Cada Centavo"
 description: "Descubra as melhores impressoras para idosos com um ótimo custo-benefício. Neste guia detalhado, revelamos três opções que vão facilitar sua vida sem estourar o orçamento."
 pubDate: "2026-12-27"
-heroImage: "/images/guia-de-custo-beneficio-3-opcoes-de-impressoras-com-bom-custo-beneficio-para-ido.jpg"
+heroImage: "https://images.pexels.com/photos/9301887/pexels-photo-9301887.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "guia"
   - "custo"

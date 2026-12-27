@@ -2,7 +2,7 @@
 title: "Veredito Final: Qual Impressoras com Bom Custo-Benefício para Idosos Vale Mais a Pena Comprar Hoje?"
 description: "Veredito Final: Qual Impressoras com Bom Custo-Benefício para Idosos Vale Mais a Pena Comprar Hoje?"
 pubDate: "2026-12-27"
-heroImage: "/images/veredito-final-qual-impressoras-com-bom-custo-beneficio-para-idosos-vale-mais-a-.jpg"
+heroImage: "https://images.pexels.com/photos/7014415/pexels-photo-7014415.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "impressoras"
   - "custo-benefício"

@@ -2,7 +2,7 @@
 title: "Checklist Essencial: O Que Avaliar em Impressoras com Bom Custo-Benefício para Idosos Antes de Fechar Pedido"
 description: "Checklist Essencial: O Que Avaliar em Impressoras com Bom Custo-Benefício para Idosos Antes de Fechar Pedido"
 pubDate: "2026-12-27"
-heroImage: "/images/checklist-essencial-o-que-avaliar-em-impressoras-com-bom-custo-beneficio-para-id.jpg"
+heroImage: "https://images.pexels.com/photos/8422657/pexels-photo-8422657.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "impressoras"
   - "idosos"
