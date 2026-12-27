@@ -2,7 +2,7 @@
 title: "Comparativo Real: Qual Impressoras com Bom Custo-Benefício para Idosos erros comuns Entrega Mais pelo Preço?"
 description: "Comparativo Real: Qual Impressoras com Bom Custo-Benefício para Idosos erros comuns Entrega Mais pelo Preço?"
 pubDate: "2026-12-27"
-heroImage: "/images/comparativo-real-qual-impressoras-com-bom-custo-beneficio-para-idosos-erros-comu.jpg"
+heroImage: "https://images.pexels.com/photos/7014413/pexels-photo-7014413.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "comparativo"
   - "real"

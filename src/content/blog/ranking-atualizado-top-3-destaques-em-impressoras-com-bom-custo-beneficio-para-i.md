@@ -2,7 +2,7 @@
 title: "Ranking Atualizado: Top 3 Destaques em Impressoras com Bom Custo-Benefício para Idosos erros comuns"
 description: "Ranking Atualizado: Top 3 Destaques em Impressoras com Bom Custo-Benefício para Idosos erros comuns"
 pubDate: "2026-12-27"
-heroImage: "/images/ranking-atualizado-top-3-destaques-em-impressoras-com-bom-custo-beneficio-para-i.jpg"
+heroImage: "https://images.pexels.com/photos/9301891/pexels-photo-9301891.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Impressora"
   - "Idosos"

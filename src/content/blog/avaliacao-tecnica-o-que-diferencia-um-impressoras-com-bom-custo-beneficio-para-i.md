@@ -2,7 +2,7 @@
 title: "Avaliação Técnica: O Que Diferencia um Impressoras com Bom Custo-Benefício para Idosos erros comuns Comum de um Profissional"
 description: "Avaliação Técnica: O Que Diferencia um Impressoras com Bom Custo-Benefício para Idosos erros comuns Comum de um Profissional"
 pubDate: "2026-12-27"
-heroImage: "/images/avaliacao-tecnica-o-que-diferencia-um-impressoras-com-bom-custo-beneficio-para-i.jpg"
+heroImage: "https://images.pexels.com/photos/37492296/pexels-photo-37492296.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "impressoras"
   - "custo benefício"

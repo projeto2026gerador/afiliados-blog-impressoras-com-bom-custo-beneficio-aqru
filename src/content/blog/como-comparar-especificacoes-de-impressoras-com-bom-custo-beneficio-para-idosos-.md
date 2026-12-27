@@ -2,7 +2,7 @@
 title: "Como Comparar Especificações de Impressoras com Bom Custo-Benefício para Idosos erros comuns Sem Confusão"
 description: "Como Comparar Especificações de Impressoras com Bom Custo-Benefício para Idosos erros comuns Sem Confusão"
 pubDate: "2026-12-27"
-heroImage: "/images/como-comparar-especificacoes-de-impressoras-com-bom-custo-beneficio-para-idosos-.jpg"
+heroImage: "https://images.pexels.com/photos/17235421/pexels-photo-17235421.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "impressora bom custo benefício"
   - "comparativo de impressoras"

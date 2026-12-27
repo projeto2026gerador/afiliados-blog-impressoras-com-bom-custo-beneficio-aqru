@@ -2,7 +2,7 @@
 title: "Prós e Contras de Impressoras com Bom Custo-Benefício para Idosos erros comuns: A Verdade Sem Enrolação"
 description: "Descubra os prós e contras das impressoras com bom custo-benefício para idosos. Evite erros comuns e tome a melhor decisão."
 pubDate: "2026-12-27"
-heroImage: "/images/pros-e-contras-de-impressoras-com-bom-custo-beneficio-para-idosos-erros-comuns-a.jpg"
+heroImage: "https://images.pexels.com/photos/11284046/pexels-photo-11284046.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "impressoras baratas"
   - "custo benefício idosos"
