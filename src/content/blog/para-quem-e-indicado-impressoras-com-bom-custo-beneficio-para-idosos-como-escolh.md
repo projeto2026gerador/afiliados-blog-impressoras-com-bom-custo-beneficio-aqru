@@ -2,7 +2,7 @@
 title: "Para Quem É Indicado Impressoras com Bom Custo-Benefício para Idosos como escolher? Descubra se Serve para Você"
 description: "Para Quem É Indicado Impressoras com Bom Custo-Benefício para Idosos como escolher? Descubra se Serve para Você"
 pubDate: "2026-12-27"
-heroImage: "/images/para-quem-e-indicado-impressoras-com-bom-custo-beneficio-para-idosos-como-escolh.jpg"
+heroImage: "https://images.pexels.com/photos/7413945/pexels-photo-7413945.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "impressoras"
   - "bom custo-benefício"

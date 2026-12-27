@@ -2,7 +2,7 @@
 title: "Tendências de Impressoras com Bom Custo-Benefício para Idosos como escolher em 2026: O Que Mudou nos Novos Modelos"
 description: "Tendências de Impressoras com Bom Custo-Benefício para Idosos como escolher em 2026: O Que Mudou nos Novos Modelos"
 pubDate: "2026-12-27"
-heroImage: "/images/tendencias-de-impressoras-com-bom-custo-beneficio-para-idosos-como-escolher-em-2.jpg"
+heroImage: "https://images.pexels.com/photos/7014413/pexels-photo-7014413.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "impressora para idosos"
   - "economia de tinta"

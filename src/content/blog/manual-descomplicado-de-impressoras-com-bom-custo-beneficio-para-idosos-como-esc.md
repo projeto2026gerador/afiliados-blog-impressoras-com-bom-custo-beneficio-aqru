@@ -2,7 +2,7 @@
 title: "Manual Descomplicado de Impressoras com Bom Custo-Benefício para Idosos como escolher para Quem Tem Pressa"
 description: "Manual Descomplicado de Impressoras com Bom Custo-Benefício para Idosos como escolher para Quem Tem Pressa"
 pubDate: "2026-12-27"
-heroImage: "/images/manual-descomplicado-de-impressoras-com-bom-custo-beneficio-para-idosos-como-esc.jpg"
+heroImage: "https://images.pexels.com/photos/12828562/pexels-photo-12828562.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "impressoras para idosos"
   - "custo benefício impressora"

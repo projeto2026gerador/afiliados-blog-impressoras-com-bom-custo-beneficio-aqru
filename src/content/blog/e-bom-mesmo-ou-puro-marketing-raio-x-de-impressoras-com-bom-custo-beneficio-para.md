@@ -2,7 +2,7 @@
 title: "É Bom Mesmo ou Puro Marketing? Raio-X de Impressoras com Bom Custo-Benefício para Idosos como escolher"
 description: "É Bom Mesmo ou Puro Marketing? Raio-X de Impressoras com Bom Custo-Benefício para Idosos como escolher"
 pubDate: "2026-12-27"
-heroImage: "/images/e-bom-mesmo-ou-puro-marketing-raio-x-de-impressoras-com-bom-custo-beneficio-para.jpg"
+heroImage: "https://images.pexels.com/photos/6050295/pexels-photo-6050295.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "idosos"
   - "tecnologia para pessoas mais velhas"

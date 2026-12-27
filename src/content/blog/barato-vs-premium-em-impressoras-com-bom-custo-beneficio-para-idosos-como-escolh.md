@@ -2,7 +2,7 @@
 title: "Barato vs Premium em Impressoras com Bom Custo-Benefício para Idosos como escolher: Onde Realmente Compensa Investir?"
 description: "Barato vs Premium em Impressoras com Bom Custo-Benefício para Idosos como escolher: Onde Realmente Compensa Investir?"
 pubDate: "2026-12-27"
-heroImage: "/images/barato-vs-premium-em-impressoras-com-bom-custo-beneficio-para-idosos-como-escolh.jpg"
+heroImage: "https://images.pexels.com/photos/17624419/pexels-photo-17624419.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Impressoras"
   - "Idosos"

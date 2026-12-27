@@ -2,7 +2,7 @@
 title: "Ranking Atualizado: Top 3 Destaques em Impressoras com Bom Custo-Benefício para Idosos como escolher"
 description: "Ranking Atualizado: Top 3 Destaques em Impressoras com Bom Custo-Benefício para Idosos como escolher"
 pubDate: "2026-12-27"
-heroImage: "/images/ranking-atualizado-top-3-destaques-em-impressoras-com-bom-custo-beneficio-para-i.jpg"
+heroImage: "https://images.pexels.com/photos/7014397/pexels-photo-7014397.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "impressoras"
   - "custo-benefício"

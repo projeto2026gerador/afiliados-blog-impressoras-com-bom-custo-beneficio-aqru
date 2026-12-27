@@ -2,7 +2,7 @@
 title: "Iniciante em Impressoras com Bom Custo-Benefício para Idosos como escolher? Comece por Este Roteiro Simples"
 description: "Iniciante em Impressoras com Bom Custo-Benefício para Idosos como escolher? Comece por Este Roteiro Simples"
 pubDate: "2026-12-27"
-heroImage: "/images/iniciante-em-impressoras-com-bom-custo-beneficio-para-idosos-como-escolher-comec.jpg"
+heroImage: "https://images.pexels.com/photos/9572351/pexels-photo-9572351.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "impressoras"
   - "custo-benefício"

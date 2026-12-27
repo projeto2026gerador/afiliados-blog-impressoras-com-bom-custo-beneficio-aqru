@@ -2,7 +2,7 @@
 title: "Guia Rápido de Compra: Impressoras com Bom Custo-Benefício para Idosos como escolher Bom e Barato Existe?"
 description: "Guia Rápido de Compra: Impressoras com Bom Custo-Benefício para Idosos como escolher Bom e Barato Existe?"
 pubDate: "2026-12-27"
-heroImage: "/images/guia-rapido-de-compra-impressoras-com-bom-custo-beneficio-para-idosos-como-escol.jpg"
+heroImage: "https://images.pexels.com/photos/9572342/pexels-photo-9572342.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "imprimir em casa"
   - "compras online"
