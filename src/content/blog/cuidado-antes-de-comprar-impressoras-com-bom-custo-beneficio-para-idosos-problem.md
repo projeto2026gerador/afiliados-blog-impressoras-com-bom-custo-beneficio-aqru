@@ -2,7 +2,7 @@
 title: "Cuidado Antes de Comprar Impressoras com Bom Custo-Benefício para Idosos problemas e soluções: 7 Erros Que Quase Todo Mundo Comete"
 description: "Evite erros comuns ao escolher uma impressora econômica mas eficaz para idosos, aprenda sobre os critérios de decisão e faça a melhor compra."
 pubDate: "2026-12-27"
-heroImage: "/images/cuidado-antes-de-comprar-impressoras-com-bom-custo-beneficio-para-idosos-problem.jpg"
+heroImage: "https://images.pexels.com/photos/9301887/pexels-photo-9301887.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Impressoras para Idosos"
   - "Bom Custo-Benefício"

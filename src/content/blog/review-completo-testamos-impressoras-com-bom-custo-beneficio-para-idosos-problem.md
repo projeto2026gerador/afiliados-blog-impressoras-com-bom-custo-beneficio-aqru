@@ -2,7 +2,7 @@
 title: "Review Completo: Testamos Impressoras com Bom Custo-Benefício para Idosos problemas e soluções na Prática — Veja o Veredito"
 description: "Review Completo: Testamos Impressoras com Bom Custo-Benefício para Idosos problemas e soluções na Prática — Veja o Veredito"
 pubDate: "2026-12-27"
-heroImage: "/images/review-completo-testamos-impressoras-com-bom-custo-beneficio-para-idosos-problem.jpg"
+heroImage: "https://images.pexels.com/photos/27086503/pexels-photo-27086503.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "impressora para idosos"
   - "jato de tinta vs laser"

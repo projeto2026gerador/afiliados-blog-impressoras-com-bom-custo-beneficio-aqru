@@ -2,7 +2,7 @@
 title: "Manutenção de Impressoras com Bom Custo-Benefício para Idosos problemas e soluções: Cuidados Simples Que Evitam Prejuízo"
 description: "Manutenção de Impressoras com Bom Custo-Benefício para Idosos problemas e soluções: Cuidados Simples Que Evitam Prejuízo"
 pubDate: "2026-12-27"
-heroImage: "/images/manutencao-de-impressoras-com-bom-custo-beneficio-para-idosos-problemas-e-soluco.jpg"
+heroImage: "https://images.pexels.com/photos/7639358/pexels-photo-7639358.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "impressoras econômicas"
   - "manutenção de equipamentos digitais"

@@ -2,7 +2,7 @@
 title: "Pequenos Detalhes em Impressoras com Bom Custo-Benefício para Idosos problemas e soluções Que Fazem Toda a Diferença no Uso"
 description: "Pequenos Detalhes em Impressoras com Bom Custo-Benefício para Idosos problemas e soluções Que Fazem Toda a Diferença no Uso"
 pubDate: "2026-12-27"
-heroImage: "/images/pequenos-detalhes-em-impressoras-com-bom-custo-beneficio-para-idosos-problemas-e.jpg"
+heroImage: "https://images.pexels.com/photos/7014413/pexels-photo-7014413.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "impressora"
   - "idoso"

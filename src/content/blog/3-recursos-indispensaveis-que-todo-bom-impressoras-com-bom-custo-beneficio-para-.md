@@ -2,7 +2,7 @@
 title: "3 Recursos Indispensáveis que Todo Bom Impressoras com Bom Custo-Benefício para Idosos problemas e soluções Precisa Ter"
 description: "3 Recursos Indispensáveis que Todo Bom Impressoras com Bom Custo-Benefício para Idosos problemas e soluções Precisa Ter"
 pubDate: "2026-12-27"
-heroImage: "/images/3-recursos-indispensaveis-que-todo-bom-impressoras-com-bom-custo-beneficio-para-.jpg"
+heroImage: "https://images.pexels.com/photos/9301888/pexels-photo-9301888.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "impressão para idosos"
   - "melhores impressoras para seniores"
