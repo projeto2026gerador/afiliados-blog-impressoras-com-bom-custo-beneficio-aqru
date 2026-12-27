@@ -2,7 +2,7 @@
 title: "Cuidado Antes de Comprar Impressoras com Bom Custo-Benefício para Idosos manutenção: 6 Erros Que Quase Todo Mundo Comete"
 description: "Cuidado Antes de Comprar Impressoras com Bom Custo-Benefício para Idosos manutenção: 6 Erros Que Quase Todo Mundo Comete"
 pubDate: "2026-12-27"
-heroImage: "/images/cuidado-antes-de-comprar-impressoras-com-bom-custo-beneficio-para-idosos-manuten.jpg"
+heroImage: "https://images.pexels.com/photos/9301887/pexels-photo-9301887.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cuidado"
   - "antes"

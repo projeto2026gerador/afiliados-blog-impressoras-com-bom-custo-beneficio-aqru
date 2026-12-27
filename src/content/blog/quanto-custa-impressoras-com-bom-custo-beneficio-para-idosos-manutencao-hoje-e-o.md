@@ -2,7 +2,7 @@
 title: "Quanto Custa Impressoras com Bom Custo-Benefício para Idosos manutenção Hoje e Onde Encontrar Mais Barato?"
 description: "Quanto Custa Impressoras com Bom Custo-Benefício para Idosos manutenção Hoje e Onde Encontrar Mais Barato?"
 pubDate: "2026-12-27"
-heroImage: "/images/quanto-custa-impressoras-com-bom-custo-beneficio-para-idosos-manutencao-hoje-e-o.jpg"
+heroImage: "https://images.pexels.com/photos/23534042/pexels-photo-23534042.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "impressoras econômicas"
   - "custo beneficio idosos"

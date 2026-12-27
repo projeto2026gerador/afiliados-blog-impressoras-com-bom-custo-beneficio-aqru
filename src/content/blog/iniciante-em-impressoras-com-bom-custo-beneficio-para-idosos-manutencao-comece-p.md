@@ -2,7 +2,7 @@
 title: "Iniciante em Impressoras com Bom Custo-Benefício para Idosos manutenção? Comece por Este Roteiro Simples"
 description: "Iniciante em Impressoras com Bom Custo-Benefício para Idosos manutenção? Comece por Este Roteiro Simples"
 pubDate: "2026-12-27"
-heroImage: "/images/iniciante-em-impressoras-com-bom-custo-beneficio-para-idosos-manutencao-comece-p.jpg"
+heroImage: "https://images.pexels.com/photos/7639358/pexels-photo-7639358.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "impressoras idosos"
   - "melhor custo benefício imprimir"

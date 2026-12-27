@@ -2,7 +2,7 @@
 title: "O Que Fazer Depois de Comprar Impressoras com Bom Custo-Benefício para Idosos manutenção: Primeiros Ajustes"
 description: "O Que Fazer Depois de Comprar Impressoras com Bom Custo-Benefício para Idosos manutenção: Primeiros Ajustes"
 pubDate: "2026-12-27"
-heroImage: "/images/o-que-fazer-depois-de-comprar-impressoras-com-bom-custo-beneficio-para-idosos-ma.jpg"
+heroImage: "https://images.pexels.com/photos/32391495/pexels-photo-32391495.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "imprimir"
   - "idosos"

@@ -2,7 +2,7 @@
 title: "Vale a Pena Comprar Impressoras com Bom Custo-Benefício para Idosos manutenção em 2026? Análise Sincera"
 description: "Vale a Pena Comprar Impressoras com Bom Custo-Benefício para Idosos manutenção em 2026? Análise Sincera"
 pubDate: "2026-12-27"
-heroImage: "/images/vale-a-pena-comprar-impressoras-com-bom-custo-beneficio-para-idosos-manutencao-e.jpg"
+heroImage: "https://images.pexels.com/photos/7654441/pexels-photo-7654441.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "impressoras para idosos"
   - "custo-benefício 2026"

@@ -2,7 +2,7 @@
 title: "Erros de Uso que Reduzem a Vida Útil de Impressoras com Bom Custo-Benefício para Idosos manutenção"
 description: "Erros de Uso que Reduzem a Vida Útil de Impressoras com Bom Custo-Benefício para Idosos manutenção"
 pubDate: "2026-12-27"
-heroImage: "/images/erros-de-uso-que-reduzem-a-vida-util-de-impressoras-com-bom-custo-beneficio-para.jpg"
+heroImage: "https://images.pexels.com/photos/3201784/pexels-photo-3201784.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "impressoras econômicas"
   - "manutenção impressora"

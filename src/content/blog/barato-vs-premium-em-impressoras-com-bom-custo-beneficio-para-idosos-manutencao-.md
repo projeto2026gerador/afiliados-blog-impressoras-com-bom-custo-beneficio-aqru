@@ -2,7 +2,7 @@
 title: "Barato vs Premium em Impressoras com Bom Custo-Benefício para Idosos manutenção: Onde Realmente Compensa Investir?"
 description: "Barato vs Premium em Impressoras com Bom Custo-Benefício para Idosos manutenção: Onde Realmente Compensa Investir?"
 pubDate: "2026-12-27"
-heroImage: "/images/barato-vs-premium-em-impressoras-com-bom-custo-beneficio-para-idosos-manutencao-.jpg"
+heroImage: "https://images.pexels.com/photos/23534042/pexels-photo-23534042.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "impressora barata"
   - "impressora premium"

@@ -2,7 +2,7 @@
 title: "Alternativas a Impressoras com Bom Custo-Benefício para Idosos manutenção: Opções Econômicas Que Surpreendem"
 description: "Alternativas a Impressoras com Bom Custo-Benefício para Idosos manutenção: Opções Econômicas Que Surpreendem"
 pubDate: "2026-12-27"
-heroImage: "/images/alternativas-a-impressoras-com-bom-custo-beneficio-para-idosos-manutencao-opcoes.jpg"
+heroImage: "https://images.pexels.com/photos/32588544/pexels-photo-32588544.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "impressoras"
   - "economia"

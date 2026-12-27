@@ -2,7 +2,7 @@
 title: "Manual Descomplicado de Impressoras com Bom Custo-Benefício para Idosos manutenção para Quem Tem Pressa"
 description: "Manual Descomplicado de Impressoras com Bom Custo-Benefício para Idosos manutenção para Quem Tem Pressa"
 pubDate: "2026-12-27"
-heroImage: "/images/manual-descomplicado-de-impressoras-com-bom-custo-beneficio-para-idosos-manutenc.jpg"
+heroImage: "https://images.pexels.com/photos/7014397/pexels-photo-7014397.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "impressoras baratas"
   - "impressão jato tinta"
