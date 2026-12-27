@@ -2,7 +2,7 @@
 title: "Como Economizar na Compra de Impressoras com Bom Custo-Benefício para Idosos comparativos Sem Abrir Mão da Qualidade"
 description: "Como Economizar na Compra de Impressoras com Bom Custo-Benefício para Idosos comparativos Sem Abrir Mão da Qualidade"
 pubDate: "2026-12-27"
-heroImage: "/images/como-economizar-na-compra-de-impressoras-com-bom-custo-beneficio-para-idosos-com.jpg"
+heroImage: "https://images.pexels.com/photos/3201783/pexels-photo-3201783.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "compras inteligentes"
   - "economizando dinheiro"

@@ -2,7 +2,7 @@
 title: "Review Completo: Testamos Impressoras com Bom Custo-Benefício para Idosos comparativos na Prática — Veja o Veredito"
 description: "Review Completo: Testamos Impressoras com Bom Custo-Benefício para Idosos comparativos na Prática — Veja o Veredito"
 pubDate: "2026-12-27"
-heroImage: "/images/review-completo-testamos-impressoras-com-bom-custo-beneficio-para-idosos-compara.jpg"
+heroImage: "https://images.pexels.com/photos/4792283/pexels-photo-4792283.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "impressoras para idosos"
   - "custo-benefício"

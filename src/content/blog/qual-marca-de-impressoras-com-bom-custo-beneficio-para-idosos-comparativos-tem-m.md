@@ -2,7 +2,7 @@
 title: "Qual Marca de Impressoras com Bom Custo-Benefício para Idosos comparativos Tem Melhor Assistência e Garantia?"
 description: "Qual Marca de Impressoras com Bom Custo-Benefício para Idosos comparativos Tem Melhor Assistência e Garantia?"
 pubDate: "2026-12-27"
-heroImage: "/images/qual-marca-de-impressoras-com-bom-custo-beneficio-para-idosos-comparativos-tem-m.jpg"
+heroImage: "https://images.pexels.com/photos/9301888/pexels-photo-9301888.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "impressoras para idosos"
   - "melhor custo benefício"

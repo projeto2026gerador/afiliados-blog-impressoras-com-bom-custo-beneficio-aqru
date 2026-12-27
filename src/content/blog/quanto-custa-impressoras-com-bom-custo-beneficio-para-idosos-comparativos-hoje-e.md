@@ -2,7 +2,7 @@
 title: "Quanto Custa Impressoras com Bom Custo-Benefício para Idosos comparativos Hoje e Onde Encontrar Mais Barato?"
 description: "Quanto Custa Impressoras com Bom Custo-Benefício para Idosos comparativos Hoje e Onde Encontrar Mais Barato?"
 pubDate: "2026-12-27"
-heroImage: "/images/quanto-custa-impressoras-com-bom-custo-beneficio-para-idosos-comparativos-hoje-e.jpg"
+heroImage: "https://images.pexels.com/photos/5990155/pexels-photo-5990155.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "quanto"
   - "custa"

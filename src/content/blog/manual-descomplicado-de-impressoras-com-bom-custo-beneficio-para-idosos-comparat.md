@@ -2,7 +2,7 @@
 title: "Manual Descomplicado de Impressoras com Bom Custo-Benefício para Idosos comparativos para Quem Tem Pressa"
 description: "Manual Descomplicado de Impressoras com Bom Custo-Benefício para Idosos comparativos para Quem Tem Pressa"
 pubDate: "2026-12-27"
-heroImage: "/images/manual-descomplicado-de-impressoras-com-bom-custo-beneficio-para-idosos-comparat.jpg"
+heroImage: "https://images.pexels.com/photos/7014414/pexels-photo-7014414.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "impressoras baratas"
   - "impressão fácil"

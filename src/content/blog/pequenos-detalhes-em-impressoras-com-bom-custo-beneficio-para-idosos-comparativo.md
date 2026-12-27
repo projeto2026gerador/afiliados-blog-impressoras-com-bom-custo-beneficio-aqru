@@ -2,7 +2,7 @@
 title: "Pequenos Detalhes em Impressoras com Bom Custo-Benefício para Idosos comparativos Que Fazem Toda a Diferença no Uso"
 description: "Pequenos Detalhes em Impressoras com Bom Custo-Benefício para Idosos comparativos Que Fazem Toda a Diferença no Uso"
 pubDate: "2026-12-27"
-heroImage: "/images/pequenos-detalhes-em-impressoras-com-bom-custo-beneficio-para-idosos-comparativo.jpg"
+heroImage: "https://images.pexels.com/photos/9301889/pexels-photo-9301889.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "impressão doméstica"
   - "bom custo-benefício"

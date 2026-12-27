@@ -2,7 +2,7 @@
 title: "Guia Definitivo de Impressoras com Bom Custo-Benefício para Idosos comparativos: O Que Ninguém Te Conta Antes da Compra"
 description: "Guia Definitivo de Impressoras com Bom Custo-Benefício para Idosos comparativos: O Que Ninguém Te Conta Antes da Compra"
 pubDate: "2026-12-27"
-heroImage: "/images/guia-definitivo-de-impressoras-com-bom-custo-beneficio-para-idosos-comparativos-.jpg"
+heroImage: "https://images.pexels.com/photos/7545298/pexels-photo-7545298.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "impressoras"
   - "custo benefício"
