@@ -2,7 +2,7 @@
 title: "Mitos e Verdades Sobre Impressoras com Bom Custo-Benefício para Idosos dúvidas frequentes que Você Precisa Saber"
 description: "Mitos e Verdades Sobre Impressoras com Bom Custo-Benefício para Idosos dúvidas frequentes que Você Precisa Saber"
 pubDate: "2026-12-27"
-heroImage: "/images/mitos-e-verdades-sobre-impressoras-com-bom-custo-beneficio-para-idosos-duvidas-f.jpg"
+heroImage: "https://images.pexels.com/photos/8441865/pexels-photo-8441865.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "impressora"
   - "custo-benefício"

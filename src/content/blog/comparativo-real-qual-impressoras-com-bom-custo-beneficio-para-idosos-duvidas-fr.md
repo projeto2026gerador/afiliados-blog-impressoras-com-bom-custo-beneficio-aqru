@@ -2,7 +2,7 @@
 title: "Comparativo Real: Qual Impressoras com Bom Custo-Benefício para Idosos dúvidas frequentes Entrega Mais pelo Preço?"
 description: "Comparativo Real: Qual Impressoras com Bom Custo-Benefício para Idosos dúvidas frequentes Entrega Mais pelo Preço?"
 pubDate: "2026-12-27"
-heroImage: "/images/comparativo-real-qual-impressoras-com-bom-custo-beneficio-para-idosos-duvidas-fr.jpg"
+heroImage: "https://images.pexels.com/photos/36861985/pexels-photo-36861985.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "impressoras para idosos"
   - "impressão jato de tinta"
