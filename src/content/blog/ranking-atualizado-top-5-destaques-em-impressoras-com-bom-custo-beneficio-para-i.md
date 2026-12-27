@@ -2,7 +2,7 @@
 title: "Ranking Atualizado: Top 5 Destaques em Impressoras com Bom Custo-Benefício para Idosos guia de compra"
 description: "Ranking Atualizado: Top 5 Destaques em Impressoras com Bom Custo-Benefício para Idosos guia de compra"
 pubDate: "2026-12-27"
-heroImage: "/images/ranking-atualizado-top-5-destaques-em-impressoras-com-bom-custo-beneficio-para-i.jpg"
+heroImage: "https://images.pexels.com/photos/7014409/pexels-photo-7014409.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "impressão fácil"
   - "custo-benefício"

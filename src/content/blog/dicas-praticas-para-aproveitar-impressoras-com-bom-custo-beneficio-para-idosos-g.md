@@ -2,7 +2,7 @@
 title: "Dicas Práticas para Aproveitar Impressoras com Bom Custo-Benefício para Idosos guia de compra por Muito Mais Tempo"
 description: "Dicas Práticas para Aproveitar Impressoras com Bom Custo-Benefício para Idosos guia de compra por Muito Mais Tempo"
 pubDate: "2026-12-27"
-heroImage: "/images/dicas-praticas-para-aproveitar-impressoras-com-bom-custo-beneficio-para-idosos-g.jpg"
+heroImage: "https://images.pexels.com/photos/9301891/pexels-photo-9301891.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "impressão econômica"
   - "custo-benefício da impressão"

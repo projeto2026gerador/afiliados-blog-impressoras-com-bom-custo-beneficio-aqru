@@ -2,7 +2,7 @@
 title: "Manutenção de Impressoras com Bom Custo-Benefício para Idosos guia de compra: Cuidados Simples Que Evitam Prejuízo"
 description: "Manutenção de Impressoras com Bom Custo-Benefício para Idosos guia de compra: Cuidados Simples Que Evitam Prejuízo"
 pubDate: "2026-12-27"
-heroImage: "/images/manutencao-de-impressoras-com-bom-custo-beneficio-para-idosos-guia-de-compra-cui.jpg"
+heroImage: "https://images.pexels.com/photos/9301891/pexels-photo-9301891.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "impressoras baratas para idosos"
   - "dicas de manutenção de impressora"

@@ -2,7 +2,7 @@
 title: "Iniciante em Impressoras com Bom Custo-Benefício para Idosos guia de compra? Comece por Este Roteiro Simples"
 description: "Iniciante em Impressoras com Bom Custo-Benefício para Idosos guia de compra? Comece por Este Roteiro Simples"
 pubDate: "2026-12-27"
-heroImage: "/images/iniciante-em-impressoras-com-bom-custo-beneficio-para-idosos-guia-de-compra-come.jpg"
+heroImage: "https://images.pexels.com/photos/7545307/pexels-photo-7545307.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "impressoras baratas"
   - "impressão econômica"

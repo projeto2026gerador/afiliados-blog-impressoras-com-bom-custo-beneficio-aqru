@@ -2,7 +2,7 @@
 title: "Alternativas a Impressoras com Bom Custo-Benefício para Idosos guia de compra: Opções Econômicas Que Surpreendem"
 description: "Alternativas a Impressoras com Bom Custo-Benefício para Idosos guia de compra: Opções Econômicas Que Surpreendem"
 pubDate: "2026-12-27"
-heroImage: "/images/alternativas-a-impressoras-com-bom-custo-beneficio-para-idosos-guia-de-compra-op.jpg"
+heroImage: "https://images.pexels.com/photos/9301897/pexels-photo-9301897.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "impressão em casa"
   - "impressões econômicas"

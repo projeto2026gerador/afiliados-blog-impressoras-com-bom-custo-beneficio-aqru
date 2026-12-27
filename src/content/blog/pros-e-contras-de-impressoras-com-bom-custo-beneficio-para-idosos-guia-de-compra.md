@@ -2,7 +2,7 @@
 title: "Prós e Contras de Impressoras com Bom Custo-Benefício para Idosos guia de compra: A Verdade Sem Enrolação"
 description: "Prós e Contras de Impressoras com Bom Custo-Benefício para Idosos guia de compra: A Verdade Sem Enrolação"
 pubDate: "2026-12-27"
-heroImage: "/images/pros-e-contras-de-impressoras-com-bom-custo-beneficio-para-idosos-guia-de-compra.jpg"
+heroImage: "https://images.pexels.com/photos/9301897/pexels-photo-9301897.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "imprimir"
   - "idosos"

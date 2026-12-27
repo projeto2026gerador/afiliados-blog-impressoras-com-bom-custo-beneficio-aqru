@@ -2,7 +2,7 @@
 title: "Testei Impressoras com Bom Custo-Benefício para Idosos guia de compra por 30 Dias: O Que Realmente Importa"
 description: "Testei Impressoras com Bom Custo-Benefício para Idosos guia de compra por 30 Dias: O Que Realmente Importa"
 pubDate: "2026-12-27"
-heroImage: "/images/testei-impressoras-com-bom-custo-beneficio-para-idosos-guia-de-compra-por-30-dia.jpg"
+heroImage: "https://images.pexels.com/photos/7014408/pexels-photo-7014408.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "impressoras para idosos"
   - "custo-benefício"

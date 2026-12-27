@@ -2,7 +2,7 @@
 title: "Erros de Uso que Reduzem a Vida Útil de Impressoras com Bom Custo-Benefício para Idosos guia de compra"
 description: "Erros de Uso que Reduzem a Vida Útil de Impressoras com Bom Custo-Benefício para Idosos guia de compra"
 pubDate: "2026-12-27"
-heroImage: "/images/erros-de-uso-que-reduzem-a-vida-util-de-impressoras-com-bom-custo-beneficio-para.jpg"
+heroImage: "https://images.pexels.com/photos/7545221/pexels-photo-7545221.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "impressoras idosos"
   - "compras de tecnologia para idosos"

@@ -2,7 +2,7 @@
 title: "Comparativo Real: Qual Impressoras com Bom Custo-Benefício para Idosos guia de compra Entrega Mais pelo Preço?"
 description: "Escolher uma impressora adequada para idosos é essencial para facilitar e tornar mais agradável o uso em casa. Descubra as melhores opções com bom custo-benefício neste comparativo detalhado."
 pubDate: "2026-12-27"
-heroImage: "/images/comparativo-real-qual-impressoras-com-bom-custo-beneficio-para-idosos-guia-de-co.jpg"
+heroImage: "https://images.pexels.com/photos/4792283/pexels-photo-4792283.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "impressoras"
   - "custo-benefício"
