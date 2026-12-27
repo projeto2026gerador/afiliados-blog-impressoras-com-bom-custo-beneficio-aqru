@@ -2,7 +2,7 @@
 title: "Quanto Custa Impressoras com Bom Custo-Benefício para Idosos vale a pena Hoje e Onde Encontrar Mais Barato?"
 description: "Quanto Custa Impressoras com Bom Custo-Benefício para Idosos vale a pena Hoje e Onde Encontrar Mais Barato?"
 pubDate: "2026-12-27"
-heroImage: "/images/quanto-custa-impressoras-com-bom-custo-beneficio-para-idosos-vale-a-pena-hoje-e-.jpg"
+heroImage: "https://images.pexels.com/photos/7014414/pexels-photo-7014414.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "impressoras"
   - "custo-benefício"

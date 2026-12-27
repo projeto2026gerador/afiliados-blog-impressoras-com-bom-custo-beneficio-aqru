@@ -2,7 +2,7 @@
 title: "Guia Definitivo de Impressoras com Bom Custo-Benefício para Idosos vale a pena: O Que Ninguém Te Conta Antes da Compra"
 description: "Guia Definitivo de Impressoras com Bom Custo-Benefício para Idosos vale a pena: O Que Ninguém Te Conta Antes da Compra"
 pubDate: "2026-12-27"
-heroImage: "/images/guia-definitivo-de-impressoras-com-bom-custo-beneficio-para-idosos-vale-a-pena-o.jpg"
+heroImage: "https://images.pexels.com/photos/8297569/pexels-photo-8297569.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "impressora"
   - "custo-benefício"

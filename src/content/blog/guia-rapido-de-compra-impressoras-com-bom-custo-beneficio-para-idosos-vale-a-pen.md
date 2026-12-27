@@ -2,7 +2,7 @@
 title: "Guia Rápido de Compra: Impressoras com Bom Custo-Benefício para Idosos vale a pena Bom e Barato Existe?"
 description: "Guia Rápido de Compra: Impressoras com Bom Custo-Benefício para Idosos vale a pena Bom e Barato Existe?"
 pubDate: "2026-12-27"
-heroImage: "/images/guia-rapido-de-compra-impressoras-com-bom-custo-beneficio-para-idosos-vale-a-pen.jpg"
+heroImage: "https://images.pexels.com/photos/3201783/pexels-photo-3201783.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "impressora"
   - "custo-benefício"

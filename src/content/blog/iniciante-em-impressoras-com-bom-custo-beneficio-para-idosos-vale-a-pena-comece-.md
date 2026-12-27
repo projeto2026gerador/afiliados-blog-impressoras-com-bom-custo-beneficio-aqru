@@ -2,7 +2,7 @@
 title: "Iniciante em Impressoras com Bom Custo-Benefício para Idosos vale a pena? Comece por Este Roteiro Simples"
 description: "Iniciante em Impressoras com Bom Custo-Benefício para Idosos vale a pena? Comece por Este Roteiro Simples"
 pubDate: "2026-12-27"
-heroImage: "/images/iniciante-em-impressoras-com-bom-custo-beneficio-para-idosos-vale-a-pena-comece-.jpg"
+heroImage: "https://images.pexels.com/photos/9301887/pexels-photo-9301887.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "impressoras"
   - "iniciante em tecnologia"

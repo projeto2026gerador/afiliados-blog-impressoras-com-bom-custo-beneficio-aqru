@@ -2,7 +2,7 @@
 title: "Como Escolher Impressoras com Bom Custo-Benefício para Idosos vale a pena Sem Jogar Dinheiro Fora (Passo a Passo)"
 description: "Como Escolher Impressoras com Bom Custo-Benefício para Idosos vale a pena Sem Jogar Dinheiro Fora (Passo a Passo)"
 pubDate: "2026-12-27"
-heroImage: "/images/como-escolher-impressoras-com-bom-custo-beneficio-para-idosos-vale-a-pena-sem-jo.jpg"
+heroImage: "https://images.pexels.com/photos/7329671/pexels-photo-7329671.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "impressora"
   - "bom custo beneficio"
