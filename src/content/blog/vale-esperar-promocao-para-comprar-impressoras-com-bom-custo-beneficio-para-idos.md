@@ -2,7 +2,7 @@
 title: "Vale Esperar Promoção para Comprar Impressoras com Bom Custo-Benefício para Idosos melhores marcas em 2026?"
 description: "Vale Esperar Promoção para Comprar Impressoras com Bom Custo-Benefício para Idosos melhores marcas em 2026?"
 pubDate: "2026-12-28"
-heroImage: "/images/vale-esperar-promocao-para-comprar-impressoras-com-bom-custo-beneficio-para-idos.jpg"
+heroImage: "https://images.pexels.com/photos/3791246/pexels-photo-3791246.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Impressora"
   - "custo-benefício"

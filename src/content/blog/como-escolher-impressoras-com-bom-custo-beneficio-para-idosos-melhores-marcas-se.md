@@ -2,7 +2,7 @@
 title: "Como Escolher Impressoras com Bom Custo-Benefício para Idosos melhores marcas Sem Jogar Dinheiro Fora (Passo a Passo)"
 description: "Como Escolher Impressoras com Bom Custo-Benefício para Idosos melhores marcas Sem Jogar Dinheiro Fora (Passo a Passo)"
 pubDate: "2026-12-27"
-heroImage: "/images/como-escolher-impressoras-com-bom-custo-beneficio-para-idosos-melhores-marcas-se.jpg"
+heroImage: "https://images.pexels.com/photos/7654604/pexels-photo-7654604.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "impressoras baratas"
   - "custo beneficio idosos"

@@ -2,7 +2,7 @@
 title: "Quanto Custa Impressoras com Bom Custo-Benefício para Idosos melhores marcas Hoje e Onde Encontrar Mais Barato?"
 description: "Descubra as melhores impressoras com bom custo-benefício para idosos, incluindo marcas confiáveis e onde encontrar as ofertas mais acessíveis."
 pubDate: "2026-12-28"
-heroImage: "/images/quanto-custa-impressoras-com-bom-custo-beneficio-para-idosos-melhores-marcas-hoj.jpg"
+heroImage: "https://images.pexels.com/photos/9301887/pexels-photo-9301887.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "impressão econômica"
   - "assistência tecnológica aos idosos"

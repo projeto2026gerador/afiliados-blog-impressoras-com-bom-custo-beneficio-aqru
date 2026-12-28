@@ -2,7 +2,7 @@
 title: "Tudo Que Mudou em Impressoras com Bom Custo-Benefício para Idosos melhores marcas Nos Últimos Meses [2026]"
 description: "Tudo Que Mudou em Impressoras com Bom Custo-Benefício para Idosos melhores marcas Nos Últimos Meses [2026]"
 pubDate: "2026-12-28"
-heroImage: "/images/tudo-que-mudou-em-impressoras-com-bom-custo-beneficio-para-idosos-melhores-marca.jpg"
+heroImage: "https://images.pexels.com/photos/9301897/pexels-photo-9301897.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "impressoras idosos"
   - "custo-benefício impressão"

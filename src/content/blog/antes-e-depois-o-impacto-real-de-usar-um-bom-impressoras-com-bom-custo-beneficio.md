@@ -2,7 +2,7 @@
 title: "Antes e Depois: O Impacto Real de Usar um Bom Impressoras com Bom Custo-Benefício para Idosos melhores marcas"
 description: "Antes e Depois: O Impacto Real de Usar um Bom Impressoras com Bom Custo-Benefício para Idosos melhores marcas"
 pubDate: "2026-12-28"
-heroImage: "/images/antes-e-depois-o-impacto-real-de-usar-um-bom-impressoras-com-bom-custo-beneficio.jpg"
+heroImage: "https://images.pexels.com/photos/7014414/pexels-photo-7014414.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "impressora"
   - "custo-benefício"

@@ -2,7 +2,7 @@
 title: "Guia Definitivo de Impressoras com Bom Custo-Benefício para Idosos melhores marcas: O Que Ninguém Te Conta Antes da Compra"
 description: "Guia Definitivo de Impressoras com Bom Custo-Benefício para Idosos melhores marcas: O Que Ninguém Te Conta Antes da Compra"
 pubDate: "2026-12-28"
-heroImage: "/images/guia-definitivo-de-impressoras-com-bom-custo-beneficio-para-idosos-melhores-marc.jpg"
+heroImage: "https://images.pexels.com/photos/6975210/pexels-photo-6975210.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "impressoras econômicas"
   - "impressão fácil"

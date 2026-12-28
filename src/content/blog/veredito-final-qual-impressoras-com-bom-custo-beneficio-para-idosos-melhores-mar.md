@@ -2,7 +2,7 @@
 title: "Veredito Final: Qual Impressoras com Bom Custo-Benefício para Idosos melhores marcas Vale Mais a Pena Comprar Hoje?"
 description: "Veredito Final: Qual Impressoras com Bom Custo-Benefício para Idosos melhores marcas Vale Mais a Pena Comprar Hoje?"
 pubDate: "2026-12-28"
-heroImage: "/images/veredito-final-qual-impressoras-com-bom-custo-beneficio-para-idosos-melhores-mar.jpg"
+heroImage: "https://images.pexels.com/photos/3040/tea-box-package.jpg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Impressoras de tinta"
   - "impressões laser"

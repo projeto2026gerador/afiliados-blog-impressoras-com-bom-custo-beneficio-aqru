@@ -2,7 +2,7 @@
 title: "Por Que Tanta Gente Troca de Impressoras com Bom Custo-Benefício para Idosos melhores marcas Depois de Poucos Meses?"
 description: "Por Que Tanta Gente Troca de Impressoras com Bom Custo-Benefício para Idosos melhores marcas Depois de Poucos Meses?"
 pubDate: "2026-12-28"
-heroImage: "/images/por-que-tanta-gente-troca-de-impressoras-com-bom-custo-beneficio-para-idosos-mel.jpg"
+heroImage: "https://images.pexels.com/photos/3791246/pexels-photo-3791246.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "tanta"
   - "gente"
