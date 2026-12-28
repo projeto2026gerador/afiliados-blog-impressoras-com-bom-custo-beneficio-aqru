@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://afiliados-blog-impressoras-com-bom-custo-beneficio-aqru.pages.dev/sitemap-index.xml
